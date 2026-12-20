@@ -1,6 +1,6 @@
 package {
     name = "mem_arena"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K1001 K 区域分配器 (系统互操作 / 内存管理)"
